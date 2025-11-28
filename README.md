@@ -7,7 +7,6 @@ An AI-powered Google Maps assistant that helps you plan amazing road trips and e
 [![Python Version](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/downloads/)
 [![Next.js](https://img.shields.io/badge/Next.js-14.0-black)](https://nextjs.org/)
 [![Google ADK](https://img.shields.io/badge/Google%20ADK-Agents-4285F4)](https://github.com/google/agent-development-kit)
-[![Contributions Welcome](https://img.shields.io/badge/contributions-welcome-brightgreen.svg?style=flat)](https://github.com/Yash-Kavaiya/GMap-Buddy/issues)
 
 ## 🌟 Overview
 
@@ -18,14 +17,7 @@ Google Maps AI is an intelligent road trip planning assistant powered by Google'
 ![GMap-Buddy UI](Images/UI.png)
 *Modern and intuitive chat interface for seamless trip planning*
 
-## 🔗 Links & Resources
 
-### 🏆 Project Showcase
-- **Devpost**: [Celebrating Google Maps](https://devpost.com/software/celebrating-google-maps) - Our project submission showcasing the capabilities and features
-
-### 👥 Contributors & Team
-- **Yash Kavaiya**: [GitHub](https://github.com/Yash-Kavaiya) | [LinkedIn](https://www.linkedin.com/in/yashkavaiya/)
-- **Vinod Kumar Konkal**: [LinkedIn](https://www.linkedin.com/in/vinod-kumar-konkal/) | [GitHub](https://github.com/Wiikay)
 
 ## ✨ Features
 
@@ -60,21 +52,25 @@ Google Maps AI is an intelligent road trip planning assistant powered by Google'
 
 ## 🚀 Getting Started
 
-### Prerequisites
+## 🧪 Prerequisites
 
-- **Python 3.11+** - For the backend API and AI agent
-- **Node.js 18+** - For the Next.js frontend
-- **Google Maps API Key** - [Get one here](https://developers.google.com/maps/documentation/javascript/get-api-key)
-- **Docker** (optional) - For containerized deployment
-- **Google Cloud CLI** (optional) - For Cloud Run deployment
+Make sure you have installed:
+
+- Python 3.11+  
+- Node.js (v18+) & npm / yarn  
+- A valid **Google Maps API Key** (with relevant APIs enabled — see below)  
+- (Optional) Docker & docker-compose — if you want containerized setup  
 
 ### Quick Start
 
 1. **Clone the repository:**
 ```bash
-git clone https://github.com/Yash-Kavaiya/GMap-Buddy.git
-cd GMap-Buddy
+   git clone https://github.com/gautham8325/Google-Maps-AI.git
+   cd Google-Maps-AI
 ```
+2.**Copy the example environment file and add your API key:**
+cp .env.example .env
+# open .env and set GOOGLE_MAPS_API_KEY=your_api_key
 
 2. **Set up environment variables:**
 ```bash
@@ -87,8 +83,8 @@ export GOOGLE_MAPS_API_KEY="your_api_key_here"
 #### Option A: Docker (Recommended)
 ```bash
 # Clone and setup
-git clone https://github.com/Yash-Kavaiya/Google-Map-AI.git
-cd Google-Map-AI
+git clone https://github.com/gautham8325/Google-Maps-AI
+cd Google-Maps-AI
 
 # Copy environment template
 cp .env.example .env
@@ -319,49 +315,6 @@ docker run -d \
 User Input → Next.js UI → FastAPI → Google ADK Agent → MCP Tools → Google Maps API → Response
 ```
 
-## 🤝 Contributing
-
-We welcome contributions to make GMap-Buddy even better! Here's how you can help:
-
-### Ways to Contribute
-
-- 🐛 **Bug Reports** - Found an issue? Let us know!
-- 💡 **Feature Requests** - Have ideas for new features?
-- 📖 **Documentation** - Help improve our docs
-- 🔧 **Code Contributions** - Submit pull requests
-- 🧪 **Testing** - Help us test on different platforms
-
-### Development Process
-
-1. **Fork the repository**
-2. **Create a feature branch**
-   ```bash
-   git checkout -b feature/amazing-feature
-   ```
-3. **Make your changes**
-   - Follow the existing code style
-   - Add tests if applicable
-   - Update documentation
-4. **Test your changes**
-   ```bash
-   # Test backend
-   python -m gmap_buddy.main
-   
-   # Test frontend
-   cd adk-ui && npm run build
-   ```
-5. **Submit a pull request**
-
-### Code Style
-
-- **Python**: Follow PEP 8 guidelines
-- **TypeScript/React**: Use ESLint and Prettier
-- **Commit Messages**: Use conventional commits format
-
-### Getting Help
-
-- 📫 **Issues**: [GitHub Issues](https://github.com/Yash-Kavaiya/GMap-Buddy/issues)
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/Yash-Kavaiya/GMap-Buddy/discussions)
 
 ### Performance Tips
 
@@ -369,11 +322,6 @@ We welcome contributions to make GMap-Buddy even better! Here's how you can help
 - **Rate Limiting**: Google Maps APIs have rate limits - the agent respects these
 - **Memory Usage**: The Docker container is optimized for memory efficiency
 - **Scaling**: Use Cloud Run for automatic scaling based on traffic
-
-### 🆘 Get Help
-- 📋 **Issues**: [Report bugs or request features](https://github.com/Yash-Kavaiya/GMap-Buddy/issues)
-- 💬 **Discussions**: [Community discussions](https://github.com/Yash-Kavaiya/GMap-Buddy/discussions)
-- 📖 **Documentation**: [Wiki & Guides](https://github.com/Yash-Kavaiya/GMap-Buddy/wiki)
 
 
 
